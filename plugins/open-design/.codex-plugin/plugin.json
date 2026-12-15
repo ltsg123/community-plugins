@@ -23,7 +23,7 @@
     "termsOfServiceURL": "https://github.com/ltsg123/open-design/blob/main/docs/terms.md",
     "composerIcon": "./assets/logo.svg"
   },
-  "version": "1.3.13",
+  "version": "1.4.0",
   "repository": "https://github.com/ltsg123/open-design",
   "homepage": "https://github.com/ltsg123/open-design",
   "author": {

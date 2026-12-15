@@ -2,10 +2,10 @@
 
 The plugin ships the Node server and the single-file MCP App so that the first
 run needs no package installation or downloader. Inspect the original
-[server](https://github.com/ltsg123/open-design/tree/14bdbf45ba59ad15ff229645a11746a14d72e154/server)
-and [editor](https://github.com/ltsg123/open-design/tree/14bdbf45ba59ad15ff229645a11746a14d72e154/src)
-at release 1.3.13. The release's
-[marketplace snapshot](https://github.com/ltsg123/open-design/tree/5c9bc85d61a1493c0fc89ff9820206f7c99421f9/plugins/design-canvas)
+[server](https://github.com/ltsg123/open-design/tree/33e987d1aa5634f546a4793d06ad18894ed70523/server)
+and [editor](https://github.com/ltsg123/open-design/tree/33e987d1aa5634f546a4793d06ad18894ed70523/src)
+at release 1.4.0. The release's
+[marketplace snapshot](https://github.com/ltsg123/open-design/tree/352a1c2b86a7869e7f8076f0b3183b51b6c66397/plugins/design-canvas)
 uses the name design-canvas. For Community Plugins, the package has a new
 catalog identity, listing metadata, documentation and MCP configuration
 with the release check disabled. The original skill, launchers, icon, bundled
@@ -25,8 +25,8 @@ dest="$(mktemp -d)"
 git clone https://github.com/ltsg123/open-design.git "$dest/source"
 (
   cd "$dest/source"
-  git checkout --detach 14bdbf45ba59ad15ff229645a11746a14d72e154
-  echo 'e7a65e82519cf7b6f96a96536fb8837c5617535710da01c21c3d55baa865217a  package-lock.json' | shasum -a 256 -c -
+  git checkout --detach 33e987d1aa5634f546a4793d06ad18894ed70523
+  echo '3118d606d504a6b6738749b24a4f87f665949505f5d80c4f11043f8442850408  package-lock.json' | shasum -a 256 -c -
   npm ci --ignore-scripts --no-audit --no-fund
   npm run package:marketplace
   cd dist-release/marketplace/plugins/design-canvas
